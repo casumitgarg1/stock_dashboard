@@ -1,0 +1,58 @@
+name: Refresh dashboards
+
+# Runs stock_dashboard.py and daily_picks.py and commits their output into
+# data/, which the Streamlit app reads. Does NOT touch Streamlit directly —
+# Streamlit Community Cloud picks up the new files on its own next load.
+
+on:
+  schedule:
+    # 13:00 UTC = 6:30 PM IST, Monday to Friday (after NSE's 3:30 PM close)
+    - cron: "0 13 * * 1-5"
+  workflow_dispatch: {}   # adds a manual "Run workflow" button on GitHub
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-dashboards
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build watchlist dashboard
+        # continue-on-error so a failure here still lets daily picks attempt to run,
+        # and still lets the "commit whatever we have" step below run.
+        continue-on-error: true
+        run: python stock_dashboard.py --out data
+
+      - name: Build daily picks
+        continue-on-error: true
+        run: python daily_picks.py --out data
+
+      - name: Commit and push the refreshed data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Nothing changed, nothing to commit."
+          else
+            git commit -m "Daily refresh: $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git pull --rebase --autostash
+            git push
+          fi
