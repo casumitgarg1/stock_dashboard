@@ -25,7 +25,7 @@ One Python script that pulls data for your 18 stocks, scores them, and writes a 
 layout without internet. Demo pages carry a red banner. Never use them for decisions.
 
 ## Run it every day automatically
-NSE closes at 3:30 pm IST, so schedule it for the evening (for example 8:30 am, Monday to Friday).
+NSE closes at 3:30 pm IST, so schedule it for the evening (for example 6:30 pm, Monday to Friday).
 
 - **Windows** (Command Prompt, edit the path):
   `schtasks /create /tn "StockDashboard" /sc weekly /d MON,TUE,WED,THU,FRI /st 18:30 /tr "python C:\path\to\stock_dashboard.py"`
