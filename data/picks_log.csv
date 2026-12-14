@@ -1,0 +1,31 @@
+date,group,rank,symbol,name,price,score,verdict,confidence
+2026-12-14,Large cap,1,GAIL,GAIL (India) Ltd.,200.88,80.1,BUY,High
+2026-12-14,Large cap,2,BSE,BSE Ltd.,4119.0,80.0,BUY,Medium
+2026-12-14,Large cap,3,TECHM,Tech Mahindra Ltd.,949.0,76.1,BUY,Medium
+2026-12-14,Large cap,4,BANKBARODA,Bank of Baroda,294.5,75.3,BUY,Medium
+2026-12-14,Large cap,5,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,9440.0,74.8,BUY,High
+2026-12-14,Large cap,6,BAJFINANCE,Bajaj Finance Ltd.,1103.5,73.9,BUY,Medium
+2026-12-14,Large cap,7,AXISBANK,Axis Bank Ltd.,1462.9,73.6,BUY,High
+2026-12-14,Large cap,8,ETERNAL,Eternal Ltd.,405.3,73.3,BUY,Medium
+2026-12-14,Large cap,9,EICHERMOT,Eicher Motors Ltd.,8328.0,71.8,BUY,High
+2026-12-14,Large cap,10,KOTAKBANK,Kotak Mahindra Bank Ltd.,522.4,71.5,BUY,High
+2026-12-14,Mid cap,1,MCX,Multi Commodity Exchange of India Ltd.,4127.0,83.8,BUY,Low
+2026-12-14,Mid cap,2,COFORGE,Coforge Ltd.,2286.5,83.2,BUY,Medium
+2026-12-14,Mid cap,3,ITCHOTELS,ITC Hotels Ltd.,202.83,82.9,BUY,Medium
+2026-12-14,Mid cap,4,MAHABANK,Bank of Maharashtra,103.98,81.3,BUY,Medium
+2026-12-14,Mid cap,5,NYKAA,FSN E-Commerce Ventures Ltd.,369.9,77.0,BUY,Low
+2026-12-14,Mid cap,6,LAURUSLABS,Laurus Labs Ltd.,2775.0,76.7,BUY,Low
+2026-12-14,Mid cap,7,KALYANKJIL,Kalyan Jewellers India Ltd.,689.0,76.3,BUY,Medium
+2026-12-14,Mid cap,8,BANKINDIA,Bank of India,173.11,75.0,BUY,Low
+2026-12-14,Mid cap,9,UNOMINDA,UNO Minda Ltd.,1417.4,74.4,BUY,Medium
+2026-12-14,Mid cap,10,GROWW,Billionbrains Garage Ventures Ltd.,233.9,73.3,BUY,Medium
+2026-12-14,Small cap,1,IGIL,International Gemological Institute Ltd.,462.45,83.5,BUY,Medium
+2026-12-14,Small cap,2,NAVINFLUOR,Navin Fluorine International Ltd.,11726.0,82.8,BUY,Medium
+2026-12-14,Small cap,3,ACUTAAS,Acutaas Chemicals Ltd.,4282.0,81.8,BUY,Medium
+2026-12-14,Small cap,4,PVRINOX,PVR INOX Ltd.,1689.6,80.9,BUY,Medium
+2026-12-14,Small cap,5,SANSERA,Sansera Engineering Ltd.,5332.2,80.4,BUY,Low
+2026-12-14,Small cap,6,RUBICON,Rubicon Research Ltd.,1999.2,80.4,BUY,Medium
+2026-12-14,Small cap,7,PPLPHARMA,Piramal Pharma Ltd.,265.5,76.9,BUY,High
+2026-12-14,Small cap,8,SAILIFE,Sai Life Sciences Ltd.,2029.5,76.4,BUY,Medium
+2026-12-14,Small cap,9,CUPID,Cupid Ltd.,437.75,76.0,BUY,Medium
+2026-12-14,Small cap,10,ATHERENERG,Ather Energy Ltd.,2030.0,74.3,BUY,Medium
