@@ -149,3 +149,33 @@ date,group,rank,symbol,name,price,score,verdict,confidence
 2026-12-18,Small cap,8,PPLPHARMA,Piramal Pharma Ltd.,273.77,77.3,BUY,High
 2026-12-18,Small cap,9,CPPLUS,Aditya Infotech Ltd.,4435.8,76.0,BUY,Medium
 2026-12-18,Small cap,10,CRAFTSMAN,Craftsman Automation Ltd.,13348.0,75.8,BUY,Medium
+2026-12-21,Large cap,1,BSE,BSE Ltd.,4288.0,83.6,BUY,Medium
+2026-12-21,Large cap,2,ETERNAL,Eternal Ltd.,401.4,75.2,BUY,Medium
+2026-12-21,Large cap,3,DIVISLAB,Divi's Laboratories Ltd.,12600.0,74.7,BUY,Low
+2026-12-21,Large cap,4,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,9596.0,74.3,BUY,High
+2026-12-21,Large cap,5,TECHM,Tech Mahindra Ltd.,952.5,74.1,BUY,Medium
+2026-12-21,Large cap,6,HAL,Hindustan Aeronautics Ltd.,5762.5,74.0,BUY,Medium
+2026-12-21,Large cap,7,BOSCHLTD,Bosch Ltd.,56600.0,73.1,BUY,Low
+2026-12-21,Large cap,8,SOLARINDS,Solar Industries India Ltd.,19910.0,72.5,BUY,Medium
+2026-12-21,Large cap,9,BANKBARODA,Bank of Baroda,288.95,72.1,BUY,Medium
+2026-12-21,Large cap,10,M&M,Mahindra & Mahindra Ltd.,3484.6,71.9,BUY,Medium
+2026-12-21,Mid cap,1,COFORGE,Coforge Ltd.,2309.0,84.6,BUY,High
+2026-12-21,Mid cap,2,MCX,Multi Commodity Exchange of India Ltd.,4054.2,81.7,BUY,Low
+2026-12-21,Mid cap,3,ITCHOTELS,ITC Hotels Ltd.,200.59,81.7,BUY,Medium
+2026-12-21,Mid cap,4,MEDANTA,Global Health Ltd.,1564.8,79.9,BUY,Medium
+2026-12-21,Mid cap,5,NYKAA,FSN E-Commerce Ventures Ltd.,383.65,79.3,BUY,Low
+2026-12-21,Mid cap,6,BHEL,Bharat Heavy Electricals Ltd.,452.4,78.8,BUY,Medium
+2026-12-21,Mid cap,7,KALYANKJIL,Kalyan Jewellers India Ltd.,684.35,78.3,BUY,Low
+2026-12-21,Mid cap,8,LAURUSLABS,Laurus Labs Ltd.,2690.6,75.9,BUY,Low
+2026-12-21,Mid cap,9,LODHA,Lodha Developers Ltd.,1250.0,75.6,BUY,High
+2026-12-21,Mid cap,10,GROWW,Billionbrains Garage Ventures Ltd.,240.98,74.2,BUY,Medium
+2026-12-21,Small cap,1,IGIL,International Gemological Institute Ltd.,460.85,85.7,BUY,Medium
+2026-12-21,Small cap,2,POONAWALLA,Poonawalla Fincorp Ltd.,537.7,85.2,BUY,Medium
+2026-12-21,Small cap,3,RUBICON,Rubicon Research Ltd.,2079.4,82.6,BUY,Medium
+2026-12-21,Small cap,4,ACUTAAS,Acutaas Chemicals Ltd.,4356.1,82.3,BUY,Low
+2026-12-21,Small cap,5,NAVINFLUOR,Navin Fluorine International Ltd.,11736.0,81.6,BUY,Medium
+2026-12-21,Small cap,6,SAILIFE,Sai Life Sciences Ltd.,2151.5,79.6,BUY,High
+2026-12-21,Small cap,7,PPLPHARMA,Piramal Pharma Ltd.,269.74,77.2,BUY,Medium
+2026-12-21,Small cap,8,BELRISE,Belrise Industries Ltd.,279.67,75.4,BUY ON DIPS,Medium
+2026-12-21,Small cap,9,AETHER,Aether Industries Ltd.,2030.4,74.8,BUY,Low
+2026-12-21,Small cap,10,BBOX,Black Box Ltd.,1122.6,74.6,BUY,Low
