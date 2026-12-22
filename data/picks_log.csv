@@ -179,3 +179,33 @@ date,group,rank,symbol,name,price,score,verdict,confidence
 2026-12-21,Small cap,8,BELRISE,Belrise Industries Ltd.,279.67,75.4,BUY ON DIPS,Medium
 2026-12-21,Small cap,9,AETHER,Aether Industries Ltd.,2030.4,74.8,BUY,Low
 2026-12-21,Small cap,10,BBOX,Black Box Ltd.,1122.6,74.6,BUY,Low
+2026-12-22,Large cap,1,BSE,BSE Ltd.,4285.9,83.4,BUY,Medium
+2026-12-22,Large cap,2,DIVISLAB,Divi's Laboratories Ltd.,12924.0,75.8,BUY,Low
+2026-12-22,Large cap,3,SOLARINDS,Solar Industries India Ltd.,19770.0,75.7,BUY,High
+2026-12-22,Large cap,4,TECHM,Tech Mahindra Ltd.,950.75,73.2,BUY,Medium
+2026-12-22,Large cap,5,BANKBARODA,Bank of Baroda,290.3,72.6,BUY,Medium
+2026-12-22,Large cap,6,M&M,Mahindra & Mahindra Ltd.,3478.2,72.4,BUY,Medium
+2026-12-22,Large cap,7,HAL,Hindustan Aeronautics Ltd.,5750.0,72.3,BUY,Medium
+2026-12-22,Large cap,8,ETERNAL,Eternal Ltd.,397.95,71.6,BUY,Medium
+2026-12-22,Large cap,9,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,9611.5,71.4,BUY,High
+2026-12-22,Large cap,10,ICICIBANK,ICICI Bank Ltd.,1620.0,70.9,BUY,High
+2026-12-22,Mid cap,1,COFORGE,Coforge Ltd.,2309.7,84.0,BUY,Medium
+2026-12-22,Mid cap,2,ITCHOTELS,ITC Hotels Ltd.,196.5,84.0,BUY,Medium
+2026-12-22,Mid cap,3,LAURUSLABS,Laurus Labs Ltd.,2860.0,82.4,BUY,Medium
+2026-12-22,Mid cap,4,MCX,Multi Commodity Exchange of India Ltd.,4000.0,81.3,BUY,Low
+2026-12-22,Mid cap,5,NYKAA,FSN E-Commerce Ventures Ltd.,382.0,79.3,BUY,Low
+2026-12-22,Mid cap,6,KALYANKJIL,Kalyan Jewellers India Ltd.,701.0,78.6,BUY,Medium
+2026-12-22,Mid cap,7,MEDANTA,Global Health Ltd.,1554.2,76.4,BUY,Medium
+2026-12-22,Mid cap,8,GROWW,Billionbrains Garage Ventures Ltd.,235.39,76.2,BUY,High
+2026-12-22,Mid cap,9,AUROPHARMA,Aurobindo Pharma Ltd.,1962.1,73.7,BUY,Low
+2026-12-22,Mid cap,10,LODHA,Lodha Developers Ltd.,1263.7,72.0,BUY,High
+2026-12-22,Small cap,1,RUBICON,Rubicon Research Ltd.,2092.9,83.9,BUY,Medium
+2026-12-22,Small cap,2,SAILIFE,Sai Life Sciences Ltd.,2118.1,83.0,BUY,High
+2026-12-22,Small cap,3,IGIL,International Gemological Institute Ltd.,474.75,82.9,BUY,Medium
+2026-12-22,Small cap,4,HONASA,Honasa Consumer Ltd.,569.45,81.2,BUY,Medium
+2026-12-22,Small cap,5,PTCIL,PTC Industries Ltd.,27240.0,79.8,BUY,Low
+2026-12-22,Small cap,6,NAVINFLUOR,Navin Fluorine International Ltd.,11636.0,78.1,BUY,Medium
+2026-12-22,Small cap,7,PPLPHARMA,Piramal Pharma Ltd.,273.51,78.0,BUY,High
+2026-12-22,Small cap,8,ACUTAAS,Acutaas Chemicals Ltd.,4443.5,78.0,BUY,Medium
+2026-12-22,Small cap,9,ENGINERSIN,Engineers India Ltd.,327.7,77.0,BUY,Medium
+2026-12-22,Small cap,10,ATHERENERG,Ather Energy Ltd.,2160.0,75.7,BUY,Medium
