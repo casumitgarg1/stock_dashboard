@@ -209,3 +209,33 @@ date,group,rank,symbol,name,price,score,verdict,confidence
 2026-12-22,Small cap,8,ACUTAAS,Acutaas Chemicals Ltd.,4443.5,78.0,BUY,Medium
 2026-12-22,Small cap,9,ENGINERSIN,Engineers India Ltd.,327.7,77.0,BUY,Medium
 2026-12-22,Small cap,10,ATHERENERG,Ather Energy Ltd.,2160.0,75.7,BUY,Medium
+2026-12-23,Large cap,1,BSE,BSE Ltd.,4312.1,83.9,BUY,Medium
+2026-12-23,Large cap,2,BOSCHLTD,Bosch Ltd.,3270.0,76.1,BUY,Medium
+2026-12-23,Large cap,3,BAJFINANCE,Bajaj Finance Ltd.,1087.0,75.9,BUY,Medium
+2026-12-23,Large cap,4,DIVISLAB,Divi's Laboratories Ltd.,12887.0,75.2,BUY,Low
+2026-12-23,Large cap,5,M&M,Mahindra & Mahindra Ltd.,3504.6,75.2,BUY,Medium
+2026-12-23,Large cap,6,BANKBARODA,Bank of Baroda,294.7,75.1,BUY,Medium
+2026-12-23,Large cap,7,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,9484.5,73.7,BUY,Medium
+2026-12-23,Large cap,8,ETERNAL,Eternal Ltd.,410.5,73.6,BUY,Medium
+2026-12-23,Large cap,9,ICICIBANK,ICICI Bank Ltd.,1632.1,73.6,BUY,High
+2026-12-23,Large cap,10,AXISBANK,Axis Bank Ltd.,1401.1,72.6,BUY,High
+2026-12-23,Mid cap,1,COFORGE,Coforge Ltd.,2288.0,84.6,BUY,High
+2026-12-23,Mid cap,2,LAURUSLABS,Laurus Labs Ltd.,2881.3,84.5,BUY,Medium
+2026-12-23,Mid cap,3,ITCHOTELS,ITC Hotels Ltd.,197.52,83.5,BUY,Medium
+2026-12-23,Mid cap,4,MCX,Multi Commodity Exchange of India Ltd.,3995.0,82.4,BUY,Medium
+2026-12-23,Mid cap,5,KALYANKJIL,Kalyan Jewellers India Ltd.,715.9,81.4,BUY,Medium
+2026-12-23,Mid cap,6,NYKAA,FSN E-Commerce Ventures Ltd.,377.75,79.1,BUY,Low
+2026-12-23,Mid cap,7,MEDANTA,Global Health Ltd.,1582.1,77.7,BUY,Medium
+2026-12-23,Mid cap,8,GROWW,Billionbrains Garage Ventures Ltd.,242.68,76.2,BUY,Medium
+2026-12-23,Mid cap,9,BANKINDIA,Bank of India,164.8,74.8,BUY,High
+2026-12-23,Mid cap,10,LTTS,L&T Technology Services Ltd.,4694.1,73.2,BUY,Low
+2026-12-23,Small cap,1,RUBICON,Rubicon Research Ltd.,2147.2,84.9,BUY,Medium
+2026-12-23,Small cap,2,HONASA,Honasa Consumer Ltd.,576.35,83.9,BUY,Medium
+2026-12-23,Small cap,3,IGIL,International Gemological Institute Ltd.,474.45,82.7,BUY,Medium
+2026-12-23,Small cap,4,SAILIFE,Sai Life Sciences Ltd.,2217.9,80.1,BUY,Medium
+2026-12-23,Small cap,5,ACUTAAS,Acutaas Chemicals Ltd.,4525.0,79.5,BUY,Low
+2026-12-23,Small cap,6,PTCIL,PTC Industries Ltd.,26420.0,79.0,BUY,Low
+2026-12-23,Small cap,7,CPPLUS,Aditya Infotech Ltd.,4434.0,78.4,BUY,Medium
+2026-12-23,Small cap,8,PPLPHARMA,Piramal Pharma Ltd.,271.09,78.1,BUY,High
+2026-12-23,Small cap,9,NAVINFLUOR,Navin Fluorine International Ltd.,11778.0,77.5,BUY,Low
+2026-12-23,Small cap,10,ATHERENERG,Ather Energy Ltd.,2159.9,74.9,BUY,Medium
